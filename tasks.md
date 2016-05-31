@@ -1,7 +1,7 @@
 # Task list
 
 - Integrate a function (app?) for creating/storing firewall rules
-- Analize communication relationshops within the networks
+- Analyze communication relationships within the networks
 - Create a real UI (templates)
 - Identify systems
  - IP address alone is no trustworthy indicator!
