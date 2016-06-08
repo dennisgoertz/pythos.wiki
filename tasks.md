@@ -14,3 +14,5 @@
 -- protocols
 - Think of a model to store role templates and how to match against the DB
 - Consider layer 2 communication in process_packet()
+- Parse information from captured SNMP responses
+- Do not do all information parsing in process_packet() but rather call additional functions for complex parsing operations that can run asynchronously
